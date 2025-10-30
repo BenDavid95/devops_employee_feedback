@@ -1,0 +1,4 @@
+Simulated Infra
+host = 127.0.0.1
+port = 5000
+created_by = terraform_local_demo

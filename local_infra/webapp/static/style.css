@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background:#f7f7f7; }
+.container { width:600px; margin:30px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+input, textarea { width:100%; padding:8px; margin:6px 0; }
+button { padding:8px 12px; }
+.feedback { border-top:1px solid #eee; padding:10px 0; }
+.meta { color:#555; font-size:0.9em; }

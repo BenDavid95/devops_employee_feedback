@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>Employee Feedback (Local Demo)</title>
+    <link rel="stylesheet" href="/static/style.css"/>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Employee Feedback (Local Demo)</h1>
+      <form action="/submit" method="post">
+        <input name="name" placeholder="Your name"/>
+        <textarea name="message" placeholder="Your feedback"></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <h2>Recent Feedback</h2>
+      {% for f in feedbacks %}
+        <div class="feedback">
+          <div class="meta"><strong>{{ f[1] }}</strong> — {{ f[3] }}</div>
+          <div class="msg">{{ f[2] }}</div>
+        </div>
+      {% else %}
+        <p>No feedback yet.</p>
+      {% endfor %}
+    </div>
+  </body>
+</html>
